@@ -1,4 +1,4 @@
-You can set the value displayed in a text field directly by using :"value-text" option.
+You can set the value displayed in a text field directly by using :value_text option.
 
 
 ```ruby
@@ -8,7 +8,7 @@ You can set the value displayed in a text field directly by using :"value-text" 
   ...
   = f.input_field :category, :as => :autocomplete, 
     :source_query => autocomplete_category_name_categories_path, 
-    :"value-text" => "your value"
+    :value_text => "your value"
 
 
 
