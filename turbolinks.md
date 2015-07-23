@@ -21,6 +21,8 @@ App's javascript `app/assets/javascripts/application.js`:
 //= require bootstrap3-typeahead
 //= require bootstrap3-autocomplete-input.min
 
+// your other js files here...
+
 //= require turbolinks
 
 ```
