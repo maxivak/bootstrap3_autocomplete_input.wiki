@@ -10,10 +10,8 @@ gem 'turbolinks'
 gem 'jquery-turbolinks'
 ```
 
-App's javascript:
+App's javascript `app/assets/javascripts/application.js`:
 ```ruby
-# app/assets/javascripts/application.js
-
 //= require jquery2
 //= require jquery.turbolinks
 //= require jquery_ujs
