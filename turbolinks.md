@@ -25,4 +25,4 @@ App's javascript `app/assets/javascripts/application.js`:
 
 ```
 
-It is important that bootstrap.js and js for the gem are included AFTER 'jquery.turbolinks' and 'turbolinks' is the last included.
+It is important that bootstrap.js and js for the gem are included AFTER 'jquery.turbolinks' and 'turbolinks' is the LAST included.
