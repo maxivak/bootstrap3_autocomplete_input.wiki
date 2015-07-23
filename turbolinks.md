@@ -1,12 +1,13 @@
 # Turbolinks
 
 The gem has its javascript files which can not work if you are using [turbolinks](https://github.com/rails/turbolinks).
+One of the known issue is that this autocomplete gem is not working for the first page loading, but it works after you refresh the page in browser.
+
 
 The correct way of using javascripts is by using [jQuery Turbolinks](https://github.com/kossnocorp/jquery.turbolinks).
 
 Gemfile:
 ```
-gem 'turbolinks'
 gem 'jquery-turbolinks'
 ```
 
