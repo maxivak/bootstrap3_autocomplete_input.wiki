@@ -5,12 +5,12 @@ You can search for a substring in a field, just like this SQL
 You just need to add the attribute **full: true**
 Just check the example bellow
 
-`class UsersController < ApplicationController`
-  `# ... some filter here`
-  `autocomplete :users, :name, { full: true }`
+`class UsersController < ApplicationController
+  # ... some filter here
+  autocomplete :users, :name, { full: true }
 
-  `# ... some actions`
+  # ... some actions
 
-`end`
+end`
 
 It might be quite useful.
