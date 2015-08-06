@@ -9,7 +9,7 @@ Just check the example bellow
 
 ```ruby
 class UsersController < ApplicationController
-    # ... some filter here
+    # ... some filters here
     autocomplete :users, :name, { full: true }
 
     # ... some actions
