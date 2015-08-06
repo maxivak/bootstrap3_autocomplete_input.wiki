@@ -7,11 +7,11 @@ Just check the example bellow
 
 `class UsersController < ApplicationController`
 
-  `# ... some filter here`
+    `# ... some filter here`
 
-  `autocomplete :users, :name, { full: true }`
+    `autocomplete :users, :name, { full: true }`
 
-  `# ... some actions`
+    `# ... some actions`
 
 `end`
 
