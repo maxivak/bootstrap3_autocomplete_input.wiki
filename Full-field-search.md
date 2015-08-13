@@ -5,7 +5,9 @@ SELECT * FROM users WHERE name like '%name%'
 ```
 
 You just need to add the attribute **full: true**
-Just check the example bellow
+
+
+Example:
 
 ```ruby
 class UsersController < ApplicationController
