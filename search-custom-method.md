@@ -20,10 +20,11 @@ def autocomplete_client_name
 
 
     # input
-    q = params[:q]
+    q = params[:q] || ''
 
     # change your query
-    where = "your custom query here"
+    #where = "your custom query here"
+    where = ["LOWER(name) LIKE ?", "#{q.downcase}%"] # basic query
 
     limit   = autocomplete_option_limit(options)
     order   = options[:order] || "id ASC"
@@ -31,9 +32,6 @@ def autocomplete_client_name
 
     # get rows from DB
     items = model.where(where).order(order).limit(limit)
-
-    # basic query
-    #items = model.where(["LOWER(name) LIKE ?", "#{term.downcase}%"]).order(order).limit(limit)
 
     #
     method_display_value = options[:display_value] if options.has_key?(:display_value)
