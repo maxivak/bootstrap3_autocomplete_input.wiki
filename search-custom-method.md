@@ -5,6 +5,8 @@ autocomplete :client, :name
 which actually generates method 'autocomplete_client_name'.
 
 
+* Create your own method named 'autocomplete_client_name'
+
 ```
 def autocomplete_client_name
     # your options
