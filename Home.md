@@ -8,3 +8,5 @@ Welcome to the bootstrap3_autocomplete_input wiki!
 [Set value for text field explicilty](set-value-text)
 
 [Full field search](Full-field-search)
+
+[Additional WHERE conditions](search-where)
