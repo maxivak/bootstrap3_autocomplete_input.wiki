@@ -20,22 +20,18 @@ def autocomplete_client_name
     # input
     q = params[:q]
 
-    #
-    term = '' # return ALL
-    term = q
-    term = '' if term.nil?
-
-    #
+    # change your query
+    where = "your custom query here"
 
     limit   = autocomplete_option_limit(options)
     order   = options[:order] || "id ASC"
 
 
     # get rows from DB
-    #items = model.where("you custom query here").order(order).limit(limit)
+    items = model.where(where).order(order).limit(limit)
 
     # basic query
-    items = model.where(["LOWER(name) LIKE ?", "#{term.downcase}%"]).order(order).limit(limit)
+    #items = model.where(["LOWER(name) LIKE ?", "#{term.downcase}%"]).order(order).limit(limit)
 
     #
     method_display_value = options[:display_value] if options.has_key?(:display_value)
