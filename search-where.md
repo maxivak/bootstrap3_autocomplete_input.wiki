@@ -27,6 +27,7 @@ autocomplete :client, :name, { :scopes => [:w_usa, :w_active]}
 
 
 * define scopes in model
+```
 class Client < ActiveRecord::Base
   ...
   # scopes
