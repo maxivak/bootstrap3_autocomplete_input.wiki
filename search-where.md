@@ -25,12 +25,12 @@ use :where_method option to add dynamic search conditions.
 class ClientsController < ApplicationController
   autocomplete :client, :name, { :where_method => :w_region }
 
-def w_region
+  def w_region
     # get value from params
-    v = params[:company_id]
+    v = params[:region_id]
 
     if v
-      w = "id=#{v}"
+      w = "region_id=#{v}"
     else
       w = nil
     end
@@ -40,3 +40,5 @@ def w_region
 end
 
 ```
+
+it will search data depending on value in params[:region_id].
