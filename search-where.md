@@ -1,5 +1,8 @@
 # Additional WHERE conditions
 
+
+## where
+
 * add additional filter using :where option
 
 ```
@@ -11,4 +14,29 @@ it will select clients only from 'region_id=1'.
 If user searches for text 'ab' in autocomplete field it will query the database:
 ```
 SELECT  clients.id, clients.name FROM "clients" WHERE (LOWER(clients.name) LIKE 'ba%') AND (region_id=1) ORDER BY clients.name ASC LIMIT ?  [["LIMIT", 10]]
+```
+
+
+## where_method
+
+use :where_method option to add dynamic search conditions.
+
+```
+class ClientsController < ApplicationController
+  autocomplete :client, :name, { :where_method => :w_region }
+
+def w_region
+    # get value from params
+    v = params[:company_id]
+
+    if v
+      w = "id=#{v}"
+    else
+      w = nil
+    end
+
+    w
+  end
+end
+
 ```
