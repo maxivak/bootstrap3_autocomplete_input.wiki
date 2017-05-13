@@ -17,6 +17,28 @@ SELECT  clients.id, clients.name FROM "clients" WHERE (LOWER(clients.name) LIKE 
 ```
 
 
+## scopes
+
+additional filter using :scopes option
+
+```
+autocomplete :client, :name, { :scopes => [:w_usa, :w_active]}
+```
+
+
+* define scopes in model
+class Client < ActiveRecord::Base
+  ...
+  # scopes
+  scope :w_usa, -> { where(region_id: 1) }
+  scope :w_active, -> { where(active: true) }
+  
+end
+
+```
+
+
+
 ## where_method
 
 use :where_method option to add dynamic search conditions.
