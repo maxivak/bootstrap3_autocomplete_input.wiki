@@ -5,7 +5,8 @@ Welcome to the bootstrap3_autocomplete_input wiki!
 * [Using with Turbolinks](turbolinks)
 
 # Examples
-[Set value for text field explicilty](set-value-text)
+[Set value for text field explicitly](set-value-text)
+[Set value for hidden field explicitly](set-value-hidden-id)
 
 [Full field search](Full-field-search)
 
